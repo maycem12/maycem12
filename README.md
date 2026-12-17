@@ -6,7 +6,6 @@
 
 Je m'intéresse particulièrement au **Machine Learning, Deep Learning, NLP, Generative AI, RAG et AI Agents**, ainsi qu'à la conception et au développement de solutions logicielles.
 
-🔎 **À la recherche d'un stage PFE de 4 à 6 mois à partir de février 2027.**
 
 ---
 
